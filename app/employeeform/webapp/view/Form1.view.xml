@@ -1,0 +1,90 @@
+<mvc:View
+    controllerName="com.employee.form.employeeform.controller.Form1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+
+    <Page id="_IDGenPage1"
+        title="Employee Information"
+        showHeader="true">
+
+        <content>
+
+            <f:SimpleForm id="_IDGenSimpleForm"
+                editable="true"
+                layout="ResponsiveGridLayout"
+                class="sapUiLargeMargin sapUiResponsiveMargin">
+
+                <f:content>
+
+                    <Title id="_IDGenTitle8" text="Basic Details" textAlign="Center"/>
+
+                    <Label id="_IDGenLabel" text="Employee ID" required="true"/>
+                    <Input id="_IDGenInput"
+                        value="{form>/employeeId}"
+                        editable="{form>/form1Editable}"/>
+
+                    <Label id="_IDGenLabel1" text="First Name" required="true"/>
+                    <Input id="_IDGenInput1"
+                        value="{form>/firstName}"
+                        editable="{form>/form1Editable}"/>
+
+                    <Label id="_IDGenLabel2" text="Last Name" required="true"/>
+                    <Input id="_IDGenInput2"
+                        value="{form>/lastName}"
+                        editable="{form>/form1Editable}"/>
+
+                    <Label id="_IDGenLabel3" text="Email Address" required="true"/>
+                    <Input id="_IDGenInput3"
+                        type="Email"
+                        showSuggestion="true"
+                        placeholder="example@company.com"
+                        value="{form>/email}"
+                        editable="{form>/form1Editable}"/>
+
+                    <Label id="_IDGenLabel4" text="Mobile Number" required="true"/>
+                    <Input id="_IDGenInput4"
+                        type="Tel"
+                        maxLength="10"
+                        value="{form>/mobile}"
+                        editable="{form>/form1Editable}"/>
+
+                </f:content>
+
+            </f:SimpleForm>
+
+        </content>
+
+        <footer>
+            <Toolbar id="_IDGenToolbar">
+
+                <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+
+                <Button id="_IDGenButton1"
+                    text="New Form"
+                    icon="sap-icon://add"
+                    press=".onNewForm"/>
+
+                <Button id="_IDGenButton2"
+                    text="Edit"
+                    icon="sap-icon://edit"
+                    press=".onEdit"/>
+
+                <Button id="_IDGenButton13"
+                    text="Save"
+                    type="Emphasized"
+                    icon="sap-icon://save"
+                    press=".onSave"/>
+
+                <Button id="_IDGenButton14"
+                    text="Next"
+                    type="Accept"
+                    icon="sap-icon://navigation-right-arrow"
+                    press=".onNext"/>
+
+            </Toolbar>
+        </footer>
+
+    </Page>
+
+</mvc:View>

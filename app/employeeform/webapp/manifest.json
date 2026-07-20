@@ -1,0 +1,144 @@
+{
+  "_version": "1.85.0",
+  "sap.app": {
+    "id": "com.employee.form.employeeform",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.27.0",
+      "toolsId": "f60f676e-0089-48fa-8b6e-3584c7ea0a83"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/employee/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.149.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.employee.form.employeeform.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true,
+          "groupId": "$auto",
+          "updateGroupId": "$auto"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+  "config": {
+    "routerClass": "sap.m.routing.Router",
+    "controlAggregation": "pages",
+    "controlId": "app",
+    "transition": "slide",
+    "type": "View",
+    "viewType": "XML",
+    "path": "com.employee.form.employeeform.view",
+    "async": true,
+    "viewPath": "com.employee.form.employeeform.view"
+  },
+  "routes": [
+    {
+      "name": "RouteForm1",
+      "pattern": "",
+      "target": "TargetForm1"
+    },
+    {
+      "name": "RouteForm2",
+      "pattern": "form2",
+      "target": "TargetForm2"
+    },
+    {
+      "name": "RouteForm3",
+      "pattern": "form3",
+      "target": "TargetForm3"
+    },
+    {
+      "name": "RoutePreview",
+      "pattern": "preview",
+      "target": "TargetPreview"
+    }
+  ],
+  "targets": {
+    "TargetForm1": {
+      "id": "Form1",
+      "name": "Form1"
+    },
+    "TargetForm2": {
+      "id": "Form2",
+      "name": "Form2"
+    },
+    "TargetForm3": {
+      "id": "Form3",
+      "name": "Form3"
+    },
+    "TargetPreview": {
+      "id": "Preview",
+      "name": "Preview"
+    }
+  }
+},
+    "rootView": {
+      "viewName": "com.employee.form.employeeform.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}
