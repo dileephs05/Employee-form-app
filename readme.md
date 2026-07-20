@@ -23,6 +23,6 @@ Learn more at <https://cap.cloud.sap>.
 
 # To Run 
 
-Npm start
-cds deploy
-cds watch
+-Npm start
+-cds deploy
+-cds watch
