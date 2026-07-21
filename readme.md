@@ -23,6 +23,8 @@ Learn more at <https://cap.cloud.sap>.
 
 # To Run 
 
+>>>>>> dileephs05-patch-1
 Npm start
 cds deploy
 cds watch
+
