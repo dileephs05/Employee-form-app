@@ -95,8 +95,13 @@
   },
   "routes": [
     {
-      "name": "RouteForm1",
+      "name": "RouteDashboard",
       "pattern": "",
+      "target": "TargetDashboard"
+    },
+    {
+      "name": "RouteForm1",
+      "pattern": "form1",
       "target": "TargetForm1"
     },
     {
@@ -116,6 +121,10 @@
     }
   ],
   "targets": {
+    "TargetDashboard": {
+      "id": "Dashboard",
+      "name": "Dashboard"
+    },
     "TargetForm1": {
       "id": "Form1",
       "name": "Form1"

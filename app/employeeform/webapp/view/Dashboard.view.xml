@@ -1,0 +1,131 @@
+<mvc:View
+    controllerName="com.employee.form.employeeform.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="_IDGenPage4"
+        title="Employee Dashboard">
+
+        <content>
+
+            <VBox id="_IDGenVBox3" class="sapUiMediumMargin">
+
+                <HBox id="_IDGenHBox"
+                    justifyContent="Center"
+                    class="sapUiSmallMarginBottom">
+
+                    <GenericTile id="_IDGenGenericTile"
+                        header="Total Employees"
+                        class="sapUiTinyMarginEnd">
+
+                        <TileContent id="_IDGenTileContent">
+                            <NumericContent id="_IDGenNumericContent"
+                                value="{dashboard>/totalEmployees}" />
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <GenericTile id="_IDGenGenericTile1"
+                        header="Draft Employees"
+                        class="sapUiTinyMarginEnd">
+
+                        <TileContent id="_IDGenTileContent1">
+                            <NumericContent id="_IDGenNumericContent1"
+                                value="{dashboard>/totalDrafts}" />
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <GenericTile id="_IDGenGenericTile2"
+                        header="Submitted Employees">
+
+                        <TileContent id="_IDGenTileContent2">
+                            <NumericContent id="_IDGenNumericContent2"
+                                value="{dashboard>/totalSubmitted}" />
+                        </TileContent>
+
+                    </GenericTile>
+
+                </HBox>
+
+                <Button
+                    id="_IDGenButton"
+                    text="Create Employee"
+                    type="Emphasized"
+                    icon="sap-icon://add"
+                    press=".onCreateEmployee"
+                    class="sapUiSmallMarginBottom" />
+
+                <Title id="_IDGenTitle1"
+                    text="Employee Records"
+                    level="H3"
+                    class="sapUiSmallMarginBottom" />
+
+                <Table
+                    id="_IDGenTable"
+                    items="{dashboard>/employees}">
+
+                    <columns>
+
+                        <Column id="_IDGenColumn">
+                            <Text id="_IDGenText14" text="Employee ID" />
+                        </Column>
+
+                        <Column id="_IDGenColumn1">
+                            <Text id="_IDGenText15" text="First Name" />
+                        </Column>
+
+                        <Column id="_IDGenColumn2">
+                            <Text id="_IDGenText16" text="Last Name" />
+                        </Column>
+
+                        <Column id="_IDGenColumn3">
+                            <Text id="_IDGenText17" text="Department" />
+                        </Column>
+
+                        <Column id="_IDGenColumn4">
+                            <Text id="_IDGenText18" text="Designation" />
+                        </Column>
+
+                        <Column id="_IDGenColumn5">
+                            <Text id="_IDGenText19" text="Status" />
+                        </Column>
+
+                    </columns>
+
+                    <items>
+
+                        <ColumnListItem id="_IDGenColumnListItem1">
+
+                            <cells>
+
+                                <Text id="_IDGenText20" text="{dashboard>employeeId}" />
+
+                                <Text id="_IDGenText21" text="{dashboard>firstName}" />
+
+                                <Text id="_IDGenText22" text="{dashboard>lastName}" />
+
+                                <Text id="_IDGenText23" text="{dashboard>department}" />
+
+                                <Text id="_IDGenText24" text="{dashboard>designation}" />
+
+                                <ObjectStatus id="_IDGenObjectStatus"
+                                    text="{= ${dashboard>isDraft} ? 'Draft' : 'Submitted' }"
+                                    state="{= ${dashboard>isDraft} ? 'Warning' : 'Success' }" />
+
+                            </cells>
+
+                        </ColumnListItem>
+
+                    </items>
+
+                </Table>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

@@ -4,50 +4,88 @@
     xmlns="sap.m"
     xmlns:f="sap.ui.layout.form">
 
-    <Page id="_IDGenPage1"
-        title="Employee Information"
-        showHeader="true">
+    <Page
+        id="_IDGenPage1"
+        title="Employee Information">
 
         <content>
 
-            <f:SimpleForm id="_IDGenSimpleForm"
+            <f:SimpleForm
+                id="_IDGenSimpleForm"
                 editable="true"
                 layout="ResponsiveGridLayout"
-                class="sapUiLargeMargin sapUiResponsiveMargin">
+                class="sapUiMediumMargin"
+                columnsL="1"
+                columnsM="1"
+                labelSpanL="3"
+                labelSpanM="3"
+                emptySpanL="2"
+                emptySpanM="1">
 
                 <f:content>
 
-                    <Title id="_IDGenTitle8" text="Basic Details" textAlign="Center"/>
+                    <Title
+                        id="_IDGenTitle8"
+                        text="Employee Details"
+                        level="H3" />
 
-                    <Label id="_IDGenLabel" text="Employee ID" required="true"/>
-                    <Input id="_IDGenInput"
+                    <Label
+                        id="_IDGenLabel"
+                        text="Employee ID"
+                        required="true" />
+
+                    <Input
+                        id="_IDGenInput"
+                        width="20rem"
                         value="{form>/employeeId}"
-                        editable="{form>/form1Editable}"/>
+                        editable="{form>/form1Editable}" />
 
-                    <Label id="_IDGenLabel1" text="First Name" required="true"/>
-                    <Input id="_IDGenInput1"
+                    <Label
+                        id="_IDGenLabel1"
+                        text="First Name"
+                        required="true" />
+
+                    <Input
+                        id="_IDGenInput1"
+                        width="20rem"
                         value="{form>/firstName}"
-                        editable="{form>/form1Editable}"/>
+                        editable="{form>/form1Editable}" />
 
-                    <Label id="_IDGenLabel2" text="Last Name" required="true"/>
-                    <Input id="_IDGenInput2"
+                    <Label
+                        id="_IDGenLabel2"
+                        text="Last Name"
+                        required="true" />
+
+                    <Input
+                        id="_IDGenInput2"
+                        width="20rem"
                         value="{form>/lastName}"
-                        editable="{form>/form1Editable}"/>
+                        editable="{form>/form1Editable}" />
 
-                    <Label id="_IDGenLabel3" text="Email Address" required="true"/>
-                    <Input id="_IDGenInput3"
+                    <Label
+                        id="_IDGenLabel3"
+                        text="Email Address"
+                        required="true" />
+
+                    <Input
+                        id="_IDGenInput3"
+                        width="20rem"
                         type="Email"
-                        showSuggestion="true"
-                        placeholder="example@company.com"
                         value="{form>/email}"
-                        editable="{form>/form1Editable}"/>
+                        editable="{form>/form1Editable}" />
 
-                    <Label id="_IDGenLabel4" text="Mobile Number" required="true"/>
-                    <Input id="_IDGenInput4"
+                    <Label
+                        id="_IDGenLabel4"
+                        text="Mobile Number"
+                        required="true" />
+
+                    <Input
+                        id="_IDGenInput4"
+                        width="20rem"
                         type="Tel"
                         maxLength="10"
                         value="{form>/mobile}"
-                        editable="{form>/form1Editable}"/>
+                        editable="{form>/form1Editable}" />
 
                 </f:content>
 
@@ -56,33 +94,39 @@
         </content>
 
         <footer>
-            <Toolbar id="_IDGenToolbar">
 
-                <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+            <OverflowToolbar id="_IDGenToolbar">
 
-                <Button id="_IDGenButton1"
+                <ToolbarSpacer id="_IDGenToolbarSpacer2" />
+
+                <Button
+                    id="_IDGenButton1"
                     text="New Form"
                     icon="sap-icon://add"
-                    press=".onNewForm"/>
+                    press=".onNewForm" />
 
-                <Button id="_IDGenButton2"
+                <Button
+                    id="_IDGenButton2"
                     text="Edit"
                     icon="sap-icon://edit"
-                    press=".onEdit"/>
+                    press=".onEdit" />
 
-                <Button id="_IDGenButton13"
+                <Button
+                    id="_IDGenButton13"
                     text="Save"
                     type="Emphasized"
                     icon="sap-icon://save"
-                    press=".onSave"/>
+                    press=".onSave" />
 
-                <Button id="_IDGenButton14"
+                <Button
+                    id="_IDGenButton14"
                     text="Next"
                     type="Accept"
                     icon="sap-icon://navigation-right-arrow"
-                    press=".onNext"/>
+                    press=".onNext" />
 
-            </Toolbar>
+            </OverflowToolbar>
+
         </footer>
 
     </Page>

@@ -1,0 +1,23 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Panel id="_IDGenPanel"
+        headerText="Entered Employee Details"
+        class="sapUiTinyMarginBottom">
+
+        <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+
+            <Text id="_IDGenText1" text="{= 'ID : ' + ${form>/employeeId}}" />
+
+            <Text id="_IDGenText2" text="{= 'Name : ' + ${form>/firstName} + ' ' + ${form>/lastName}}" />
+
+            <Text id="_IDGenText3" text="{= 'Email : ' + ${form>/email}}" />
+
+            <Text id="_IDGenText4" text="{= 'Mobile : ' + ${form>/mobile}}" />
+
+        </VBox>
+
+    </Panel>
+
+</core:FragmentDefinition>

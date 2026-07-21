@@ -2,114 +2,136 @@
     controllerName="com.employee.form.employeeform.controller.Form2"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
+    xmlns:core="sap.ui.core"
     xmlns:f="sap.ui.layout.form">
 
-    <Page id="_IDGenPage" title="Employee Information">
+    <Page
+        id="_IDGenPage"
+        title="Employee Information">
 
         <content>
 
-            <Panel id="_IDGenPanel"
-                headerText="Basic Details"
-                class="sapUiResponsiveMargin">
+            <VBox id="_IDGenVBox2" class="sapUiMediumMargin">
 
-                <VBox id="_IDGenVBox" class="sapUiMediumMargin">
+                <core:Fragment
+                    fragmentName="com.employee.form.employeeform.view.fragments.Form1Summary"
+                    type="XML" />
 
-                    <HBox id="_IDGenHBox">
-                        <Label id="_IDGenLabel5" text="Employee ID:" width="150px"/>
-                        <Text id="_IDGenText" text="{form>/employeeId}"/>
-                    </HBox>
-
-                    <HBox id="_IDGenHBox1">
-                        <Label id="_IDGenLabel6" text="First Name:" width="150px"/>
-                        <Text id="_IDGenText1" text="{form>/firstName}"/>
-                    </HBox>
-
-                    <HBox id="_IDGenHBox2">
-                        <Label id="_IDGenLabel7" text="Last Name:" width="150px"/>
-                        <Text id="_IDGenText2" text="{form>/lastName}"/>
-                    </HBox>
-
-                    <HBox id="_IDGenHBox3">
-                        <Label id="_IDGenLabel8" text="Email Address:" width="150px"/>
-                        <Text id="_IDGenText3" text="{form>/email}"/>
-                    </HBox>
-
-                    <HBox id="_IDGenHBox4">
-                        <Label id="_IDGenLabel9" text="Mobile Number:" width="150px"/>
-                        <Text id="_IDGenText4" text="{form>/mobile}"/>
-                    </HBox>
-
-                </VBox>
-
-                <f:SimpleForm id="_IDGenSimpleForm1"
+                <f:SimpleForm
+                    id="_IDGenSimpleForm1"
                     editable="true"
-                    layout="ResponsiveGridLayout">
+                    layout="ResponsiveGridLayout"
+                    columnsL="1"
+                    columnsM="1"
+                    labelSpanL="3"
+                    labelSpanM="3"
+                    emptySpanL="2"
+                    emptySpanM="1">
 
                     <f:content>
 
-                        <Title id="_IDGenTitle" text="Address Details"/>
+                        <Title
+                            id="_IDGenTitle"
+                            text="Address Details"
+                            level="H3" />
 
-                        <Label id="_IDGenLabel15" text="Address" required="true"/>
-                        <Input id="_IDGenInput5"
+                        <Label
+                            id="_IDGenLabel15"
+                            text="Address"
+                            required="true" />
+
+                        <Input
+                            id="_IDGenInput5"
+                            width="20rem"
                             value="{form>/address}"
-                            editable="{form>/form2Editable}"/>
+                            editable="{form>/form2Editable}" />
 
-                        <Label id="_IDGenLabel16" text="City" required="true"/>
-                        <Input id="_IDGenInput6"
+                        <Label
+                            id="_IDGenLabel16"
+                            text="City"
+                            required="true" />
+
+                        <Input
+                            id="_IDGenInput6"
+                            width="20rem"
                             value="{form>/city}"
-                            editable="{form>/form2Editable}"/>
+                            editable="{form>/form2Editable}" />
 
-                        <Label id="_IDGenLabel17" text="State" required="true"/>
-                        <Input id="_IDGenInput7"
+                        <Label
+                            id="_IDGenLabel17"
+                            text="State"
+                            required="true" />
+
+                        <Input
+                            id="_IDGenInput7"
+                            width="20rem"
                             value="{form>/state}"
-                            editable="{form>/form2Editable}"/>
+                            editable="{form>/form2Editable}" />
 
-                        <Label id="_IDGenLabel18" text="Country" required="true"/>
-                        <Input id="_IDGenInput8"
+                        <Label
+                            id="_IDGenLabel18"
+                            text="Country"
+                            required="true" />
+
+                        <Input
+                            id="_IDGenInput8"
+                            width="20rem"
                             value="{form>/country}"
-                            editable="{form>/form2Editable}"/>
+                            editable="{form>/form2Editable}" />
 
-                        <Label id="_IDGenLabel19" text="Pincode" required="true"/>
-                        <Input id="_IDGenInput9"
+                        <Label
+                            id="_IDGenLabel19"
+                            text="Pincode"
+                            required="true" />
+
+                        <Input
+                            id="_IDGenInput9"
+                            width="20rem"
                             value="{form>/pincode}"
-                            editable="{form>/form2Editable}"/>
+                            editable="{form>/form2Editable}" />
 
                     </f:content>
 
                 </f:SimpleForm>
 
-            </Panel>
+            </VBox>
 
         </content>
 
         <footer>
-            <Toolbar id="_IDGenToolbar1">
 
-                <Button id="_IDGenButton4"
+            <OverflowToolbar id="_IDGenToolbar1">
+
+                <Button
+                    id="_IDGenButton4"
                     text="Previous"
                     icon="sap-icon://navigation-left-arrow"
-                    press=".onPrevious"/>
+                    press=".onPrevious" />
 
-                <ToolbarSpacer id="_IDGenToolbarSpacer1"/>
+                <ToolbarSpacer id="_IDGenToolbarSpacer" />
 
-                <Button id="_IDGenButton5"
+                <Button
+                    id="_IDGenButton5"
                     text="Edit"
                     icon="sap-icon://edit"
-                    press=".onEdit"/>
+                    press=".onEdit" />
 
-                <Button id="_IDGenButton6"
+                <Button
+                    id="_IDGenButton6"
                     text="Save"
                     type="Emphasized"
                     icon="sap-icon://save"
-                    press=".onSave"/>
+                    press=".onSave" />
 
-                <Button id="_IDGenButton7"
+                <Button
+                    id="_IDGenButton7"
                     text="Next"
                     type="Accept"
                     icon="sap-icon://navigation-right-arrow"
-                    press=".onNext"/>
+                    press=".onNext" />
 
-            </Toolbar>
+            </OverflowToolbar>
+
         </footer>
 
     </Page>

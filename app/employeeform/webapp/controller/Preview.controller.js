@@ -94,7 +94,7 @@ sap.ui.define([
 
                     this.getOwnerComponent()
                         .getRouter()
-                        .navTo("RouteForm1");
+                        .navTo("RouteDashboard");
 
                 } catch (oError) {
 
